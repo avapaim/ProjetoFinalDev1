@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ProjetoFinalDev1.Application.Tests/ProjetoFinalDev1.Application.Tests.csproj" />
+  <Project Path="ProjetoFinalDev1.Application/ProjetoFinalDev1.Application.csproj" />
+  <Project Path="ProjetoFinalDev1.Domain.Tests/ProjetoFinalDev1.Domain.Tests.csproj" />
+  <Project Path="ProjetoFinalDev1.Domain/ProjetoFinalDev1.Domain.csproj" />
+  <Project Path="ProjetoFinalDev1.Infrastructure.Tests/ProjetoFinalDev1.Infrastructure.Tests.csproj" />
+  <Project Path="ProjetoFinalDev1.Infrastructure/ProjetoFinalDev1.Infrastructure.csproj" />
+</Solution>
